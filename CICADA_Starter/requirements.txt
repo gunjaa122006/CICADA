@@ -1,0 +1,6 @@
+# CICADA - Contextual Intelligence for Cybersecurity, Adaptive Detection and Autonomous Defence
+# Version: 0.1.0
+#
+# No third-party packages are required for the current phase (Milestone 0).
+# Both cicada.py and test_cicada.py use only the Python standard library
+# (statistics and unittest).
